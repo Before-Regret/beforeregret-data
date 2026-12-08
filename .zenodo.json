@@ -1,7 +1,7 @@
 {
-  "title": "Before Regret open data: US flood insurance, disaster aid, housing age, permits and mortgage datasets",
+  "title": "Before Regret Open Data: US County and ZIP-Code Datasets on Flood Insurance, FEMA Disaster Aid, Dams, Housing Age, Building Permits and Mortgage Denials",
   "upload_type": "dataset",
-  "description": "<p>County, state and ZIP-code datasets behind the research studies published at https://www.beforeregret.com/research/ : flood insurance claims and take-up, FEMA homeowner aid, high-hazard dams, housing age, residential building permits, the building codes new homes are permitted under, mortgage denials that cite the property, and Florida flood insurance premiums.</p><p>Every data file is a byte-for-byte copy of a file the study page publishes. Each dataset folder's README repeats the study page's data card, notes, sources and citation. Where this record and a study page disagree, the study page is the reference.</p><p>This product uses the Federal Emergency Management Agency's OpenFEMA API, but is not endorsed by FEMA. The Federal Government or FEMA cannot vouch for the data or analyses derived from these data after the data have been retrieved from the Agency's website(s). This product uses the Census Bureau Data API but is not endorsed or certified by the Census Bureau.</p>",
+  "description": "<p><strong>Free, ready-to-cite US datasets on flood insurance, disaster aid, dams, housing age, building permits and mortgage denials, by county, state and ZIP code.</strong> 13 datasets in CSV and JSON, built from public data published by FEMA (OpenFEMA and the National Risk Index), the U.S. Census Bureau (American Community Survey and Building Permits Survey), NOAA, the US Army Corps of Engineers (National Inventory of Dams) and the FFIEC (HMDA).</p><p>Each dataset is the data behind a published study at https://www.beforeregret.com/research/ , and comes with that study's method notes, sources and citation.</p><p><strong>What's inside</strong></p><ul><li><strong>NFIP flood claims paid outside mapped high-risk flood zones</strong>: county, 1978 to June 2026 (FEMA NFIP claims; NFIP take-up rates)</li><li><strong>Flood insurance take-up rates set against flood risk</strong>: county, snapshot of 18 nov 2026 (FEMA NFIP take-up rates; FEMA National Risk Index)</li><li><strong>What Florida single-family owners pay for NFIP flood insurance against FEMA's full-risk premium</strong>: zip code and county, policies as of 1 sep 2026 (FEMA NFIP policies)</li><li><strong>Flood claims, flood insurance take-up and FEMA homeowner aid in the seven counties of disaster DR-4956-FL</strong>: county, see dataset readme (FEMA OpenFEMA (4 tables))</li><li><strong>FEMA homeowner aid against FEMA-recorded damage</strong>: county; disaster by state, Nov 2002 to Oct 2026 (FEMA Individuals and Households Program; disaster declarations)</li><li><strong>FEMA-funded buyouts (acquisition) and elevations of single-family homes</strong>: state and zip code, 1996 to Sep 2025 (FEMA Hazard Mitigation Assistance)</li><li><strong>Homeowners insurance cost against natural hazard risk</strong>: state and county, 2020 to 2024 (Census ACS; FEMA National Risk Index)</li><li><strong>Storm frequency, housing age and reported insurance cost</strong>: 100 most populous counties, 2015 to 2024 (NOAA Storm Events; Census ACS)</li><li><strong>High-hazard-potential dams and their condition ratings</strong>: county, 2025 (US Army Corps of Engineers, National Inventory of Dams)</li><li><strong>Homes built before 1940</strong>: county (50 states and dc), ACS 2020 to 2024 (Census ACS table B25034)</li><li><strong>Which building code new homes were permitted under</strong>: county and permit office, 2025 (Census Building Permits Survey; FEMA BCAT)</li><li><strong>New residential building permits, single-family and multifamily</strong>: county, Jan 2025 to Oct 2026 (Census Building Permits Survey)</li><li><strong>Home-purchase mortgage denials that cite the property (collateral)</strong>: county and state, 2025 (FFIEC HMDA)</li></ul><p><strong>Why use it:</strong> tidy CSV files plus a JSON file per dataset; a README per dataset listing every CSV column with its type and blank count, with code columns that must keep leading zeros flagged; SHA-256 checksums matching the files published on each study page; CC BY 4.0, free to reuse with credit, including commercially.</p><p>Where this record and a study page disagree, the study page is the reference.</p><p>This product uses the Federal Emergency Management Agency's OpenFEMA API, but is not endorsed by FEMA. The Federal Government or FEMA cannot vouch for the data or analyses derived from these data after the data have been retrieved from the Agency's website(s). This product uses the Census Bureau Data API but is not endorsed or certified by the Census Bureau.</p>",
   "creators": [
     {
       "name": "Before Regret"
@@ -10,15 +10,36 @@
   "license": "cc-by-4.0",
   "access_right": "open",
   "keywords": [
-    "flood insurance",
-    "NFIP",
+    "flood insurance data",
+    "NFIP claims by county",
+    "NFIP policies",
+    "flood insurance premiums",
+    "Risk Rating 2.0",
+    "flood zone",
     "OpenFEMA",
     "FEMA disaster aid",
+    "FEMA Individual Assistance",
+    "FEMA buyouts",
+    "hazard mitigation",
+    "National Risk Index",
+    "National Inventory of Dams",
+    "high hazard dams",
     "housing age",
-    "building permits",
+    "year structure built",
+    "American Community Survey",
+    "building permits by county",
+    "Building Permits Survey",
     "building codes",
     "HMDA",
-    "county data"
+    "mortgage denial reasons",
+    "collateral",
+    "homeowners insurance cost",
+    "NOAA Storm Events",
+    "county-level data",
+    "ZIP code data",
+    "United States",
+    "housing",
+    "natural hazards"
   ],
   "related_identifiers": [
     {

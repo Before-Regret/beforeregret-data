@@ -1,6 +1,6 @@
 cff-version: 1.2.0
 message: "If you use these data, please cite the Before Regret study page you used, and this collection as below."
-title: "Before Regret open data: US flood insurance, disaster aid, housing age, permits and mortgage datasets"
+title: "Before Regret Open Data: US County and ZIP-Code Datasets on Flood Insurance, FEMA Disaster Aid, Dams, Housing Age, Building Permits and Mortgage Denials"
 type: dataset
 authors:
   - name: "Before Regret"
@@ -9,13 +9,35 @@ license: CC-BY-4.0
 url: "https://www.beforeregret.com/research/"
 version: "2026.12.08"
 date-released: "2026-12-08"
+abstract: "Free, ready-to-cite US datasets on flood insurance, disaster aid, dams, housing age, building permits and mortgage denials, by county, state and ZIP code. 13 datasets in CSV and JSON built from public FEMA, U.S. Census Bureau, NOAA, US Army Corps of Engineers and FFIEC data, each the data behind a published Before Regret study."
 keywords:
-  - flood insurance
-  - NFIP
-  - OpenFEMA
-  - FEMA disaster aid
-  - housing age
-  - building permits
-  - building codes
-  - HMDA
-  - county data
+  - "flood insurance data"
+  - "NFIP claims by county"
+  - "NFIP policies"
+  - "flood insurance premiums"
+  - "Risk Rating 2.0"
+  - "flood zone"
+  - "OpenFEMA"
+  - "FEMA disaster aid"
+  - "FEMA Individual Assistance"
+  - "FEMA buyouts"
+  - "hazard mitigation"
+  - "National Risk Index"
+  - "National Inventory of Dams"
+  - "high hazard dams"
+  - "housing age"
+  - "year structure built"
+  - "American Community Survey"
+  - "building permits by county"
+  - "Building Permits Survey"
+  - "building codes"
+  - "HMDA"
+  - "mortgage denial reasons"
+  - "collateral"
+  - "homeowners insurance cost"
+  - "NOAA Storm Events"
+  - "county-level data"
+  - "ZIP code data"
+  - "United States"
+  - "housing"
+  - "natural hazards"
