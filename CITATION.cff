@@ -7,7 +7,15 @@ authors:
     website: "https://www.beforeregret.com/"
 license: CC-BY-4.0
 url: "https://www.beforeregret.com/research/"
-version: "2026.12.08"
+version: "v2026.12.08"
+doi: "10.5281/zenodo.24966825"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.24966825"
+    description: "All versions (always resolves to the latest)"
+  - type: doi
+    value: "10.5281/zenodo.24966826"
+    description: "Version v2026.12.08"
 date-released: "2026-12-08"
 abstract: "Free, ready-to-cite US datasets on flood insurance, disaster aid, dams, housing age, building permits and mortgage denials, by county, state and ZIP code. 13 datasets in CSV and JSON built from public FEMA, U.S. Census Bureau, NOAA, US Army Corps of Engineers and FFIEC data, each the data behind a published Before Regret study."
 keywords:

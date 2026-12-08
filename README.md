@@ -1,5 +1,7 @@
 # Before Regret open data
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24966825.svg)](https://doi.org/10.5281/zenodo.24966825)
+
 **Free, ready-to-cite US datasets on flood insurance, disaster aid, dams, housing age, building permits and
 mortgage denials, by county, state and ZIP code.** 13 datasets in CSV and JSON, built from public data
 published by FEMA, the U.S. Census Bureau, NOAA, the US Army Corps of Engineers and the FFIEC, and
@@ -73,8 +75,16 @@ the FFIEC) are not endorsed by, and do not endorse, these analyses.
 
 ## How to cite
 
-Cite the study page you used. Each dataset README carries the study's own citation. For the
-collection as a whole, see [`CITATION.cff`](CITATION.cff).
+Cite the study page you used; each dataset README carries the study's own citation. To cite the
+collection itself:
+
+> Before Regret (2026). *Before Regret Open Data: US County and ZIP-Code Datasets on Flood Insurance,
+> FEMA Disaster Aid, Dams, Housing Age, Building Permits and Mortgage Denials* (Version v2026.12.08)
+> [Data set]. Zenodo. https://doi.org/10.5281/zenodo.24966826
+
+DOI for this version: [10.5281/zenodo.24966826](https://doi.org/10.5281/zenodo.24966826).
+DOI for all versions, which always points to the latest:
+[10.5281/zenodo.24966825](https://doi.org/10.5281/zenodo.24966825). See also [`CITATION.cff`](CITATION.cff).
 
 ## Notices
 
