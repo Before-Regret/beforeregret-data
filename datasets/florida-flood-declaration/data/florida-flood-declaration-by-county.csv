@@ -1,0 +1,8 @@
+county,state,household_aid_declared_dr4956,classifiable_nfip_claims,pct_claims_outside_mapped_zone,paid_on_out_of_zone_claims_usd,florida_rank_out_of_zone_share,nfip_takeup_inside_mapped_zone_pct,nfip_policies_inside_zone,homes_inside_mapped_zone,fema_owner_registrations_since_2002,fema_owner_approved,fema_owner_aid_usd,fema_aid_per_approved_usd
+Brevard,FL,true,5667,61,39854838,1,53.3,7915,14839,131796,48340,85860696,1776
+Hardee,FL,false,128,44.5,2469453,,19.9,70,351,12539,6577,25193211,3831
+Indian River,FL,true,3336,39.6,20081151,11,59,4938,8375,45100,19901,36900326,1854
+Martin,FL,true,2583,40.5,13603594,10,78.6,2970,3779,34868,15780,27847962,1765
+Okeechobee,FL,true,293,26.3,673125,,26.2,996,3795,15903,7635,19061308,2497
+Palm Beach,FL,true,10422,50,32270985,5,77.7,18859,24273,272422,100923,161480386,1600
+St. Lucie,FL,true,3953,25,14339335,19,65.9,2660,4035,91840,34988,72083473,2060

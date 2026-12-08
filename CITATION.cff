@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use these data, please cite the Before Regret study page you used, and this collection as below."
+title: "Before Regret open data: US flood insurance, disaster aid, housing age, permits and mortgage datasets"
+type: dataset
+authors:
+  - name: "Before Regret"
+    website: "https://www.beforeregret.com/"
+license: CC-BY-4.0
+url: "https://www.beforeregret.com/research/"
+version: "2026.12.08"
+date-released: "2026-12-08"
+keywords:
+  - flood insurance
+  - NFIP
+  - OpenFEMA
+  - FEMA disaster aid
+  - housing age
+  - building permits
+  - building codes
+  - HMDA
+  - county data

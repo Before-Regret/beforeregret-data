@@ -1,0 +1,95 @@
+{
+  "title": "Before Regret open data: US flood insurance, disaster aid, housing age, permits and mortgage datasets",
+  "upload_type": "dataset",
+  "description": "<p>County, state and ZIP-code datasets behind the research studies published at https://www.beforeregret.com/research/ : flood insurance claims and take-up, FEMA homeowner aid, high-hazard dams, housing age, residential building permits, the building codes new homes are permitted under, mortgage denials that cite the property, and Florida flood insurance premiums.</p><p>Every data file is a byte-for-byte copy of a file the study page publishes. Each dataset folder's README repeats the study page's data card, notes, sources and citation. Where this record and a study page disagree, the study page is the reference.</p><p>This product uses the Federal Emergency Management Agency's OpenFEMA API, but is not endorsed by FEMA. The Federal Government or FEMA cannot vouch for the data or analyses derived from these data after the data have been retrieved from the Agency's website(s). This product uses the Census Bureau Data API but is not endorsed or certified by the Census Bureau.</p>",
+  "creators": [
+    {
+      "name": "Before Regret"
+    }
+  ],
+  "license": "cc-by-4.0",
+  "access_right": "open",
+  "keywords": [
+    "flood insurance",
+    "NFIP",
+    "OpenFEMA",
+    "FEMA disaster aid",
+    "housing age",
+    "building permits",
+    "building codes",
+    "HMDA",
+    "county data"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://www.beforeregret.com/research/outside-the-zone/",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://www.beforeregret.com/research/risk-without-cover/",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://www.beforeregret.com/research/risk-without-price/",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://www.beforeregret.com/research/high-hazard-dams/",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://www.beforeregret.com/research/oldest-housing/",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://www.beforeregret.com/research/permit-pulse/",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://www.beforeregret.com/research/raise-or-remove/",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://www.beforeregret.com/research/allegheny-storm-premium/",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://www.beforeregret.com/research/north-texas-roof-age/",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://www.beforeregret.com/research/built-to-code/",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://www.beforeregret.com/research/fema-aid-gap/",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://www.beforeregret.com/research/mortgage-denied-collateral/",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://www.beforeregret.com/research/florida-flood-declaration/",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://www.beforeregret.com/research/florida-flood-premiums/",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ]
+}
